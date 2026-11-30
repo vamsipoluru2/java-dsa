@@ -3,6 +3,50 @@
   "configurations": [
     {
       "type": "java",
+      "name": "_09LengthOfLoop",
+      "request": "launch",
+      "mainClass": "_09LengthOfLoop",
+      "projectName": "dsa-LL_med"
+    },
+    {
+      "type": "java",
+      "name": "Run current file",
+      "request": "launch",
+      "mainClass": "${fileBasenameNoExtension}",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "_08StartingNodeOfLoop",
+      "request": "launch",
+      "mainClass": "_08StartingNodeOfLoop",
+      "projectName": ""
+    },
+    {
+      "type": "java",
+      "name": "_07DetectCycleInLL",
+      "request": "launch",
+      "mainClass": "_07DetectCycleInLL",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "_06IntersectionOfYLL",
+      "request": "launch",
+      "mainClass": "_06IntersectionOfYLL",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
       "name": "_04PalindromeLL",
       "request": "launch",
       "mainClass": "_04PalindromeLL",

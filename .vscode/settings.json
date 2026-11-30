@@ -3,7 +3,7 @@
     "code-runner.fileDirectoryAsCwd": true,
     "code-runner.saveFileBeforeRun": true,
     "code-runner.executorMap": {
-        "java": "cmd /c \"cd /d $dir && javac -g -d %TEMP%\\jrun $fileName && java -cp %TEMP%\\jrun $fileNameWithoutExt\""
+        "java": "javac -g -d \"$env:TEMP\\jrun\" $fileName; if ($?) { java -cp \"$env:TEMP\\jrun\" $fileNameWithoutExt }"
     },
     "java.debug.settings.enableRunDebugCodeLens": false,
     "java.debug.settings.onBuildFailureProceed": true,
