@@ -3,10 +3,27 @@
   "configurations": [
     {
       "type": "java",
-      "name": "_09LengthOfLoop",
+      "name": "_05FlattenOfLL",
       "request": "launch",
-      "mainClass": "_09LengthOfLoop",
-      "projectName": "dsa-LL_med"
+      "mainClass": "_05FlattenOfLL",
+      "projectName": "dsa-LL_hard"
+    },
+    {
+      "type": "java",
+      "name": "_03MergeTwoSortedLL",
+      "request": "launch",
+      "mainClass": "_03MergeTwoSortedLL",
+      "projectName": "dsa-LL_hard"
+    },
+    {
+      "type": "java",
+      "name": "_02RotateLL",
+      "request": "launch",
+      "mainClass": "_02RotateLL",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
     },
     {
       "type": "java",
@@ -17,6 +34,13 @@
       "classPaths": [
         "${workspaceFolder}/.vscode/java-build"
       ]
+    },
+    {
+      "type": "java",
+      "name": "_09LengthOfLoop",
+      "request": "launch",
+      "mainClass": "_09LengthOfLoop",
+      "projectName": "dsa-LL_med"
     },
     {
       "type": "java",
