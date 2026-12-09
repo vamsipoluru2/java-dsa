@@ -2,6 +2,18 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "Make current folder a Java project",
+            "type": "process",
+            "command": "powershell",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy", "Bypass",
+                "-File", "${workspaceFolder}/.vscode/add-java-project.ps1",
+                "-Folder", "${fileDirname}"
+            ],
+            "problemMatcher": []
+        },
+        {
             "label": "Compile current Java file",
             "type": "process",
             "command": "C:\\Program Files\\Eclipse Adoptium1\\jdk-21.0.3.9-hotspot\\bin\\javac.exe",

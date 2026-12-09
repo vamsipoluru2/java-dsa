@@ -3,6 +3,36 @@
   "configurations": [
     {
       "type": "java",
+      "name": "_01BitManipulation",
+      "request": "launch",
+      "mainClass": "_01BitManipulation",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "_02RemoveDuplicatesFromSortedDLL",
+      "request": "launch",
+      "mainClass": "_02RemoveDuplicatesFromSortedDLL",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "_01DeleteAllOccurrencesOfKey",
+      "request": "launch",
+      "mainClass": "_01DeleteAllOccurrencesOfKey",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
       "name": "_05FlattenOfLL",
       "request": "launch",
       "mainClass": "_05FlattenOfLL",
