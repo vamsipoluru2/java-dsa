@@ -3,6 +3,30 @@
   "configurations": [
     {
       "type": "java",
+      "name": "_08XOROfNumbers",
+      "request": "launch",
+      "mainClass": "_08XOROfNumbers",
+      "projectName": "dsa-day07_BitManuplation"
+    },
+    {
+      "type": "java",
+      "name": "_06DivideTwoIntegers",
+      "request": "launch",
+      "mainClass": "_06DivideTwoIntegers",
+      "projectName": "dsa-day07_BitManuplation"
+    },
+    {
+      "type": "java",
+      "name": "_05SingleNumberIII",
+      "request": "launch",
+      "mainClass": "_05SingleNumberIII",
+      "preLaunchTask": "Compile current Java file",
+      "classPaths": [
+        "${workspaceFolder}/.vscode/java-build"
+      ]
+    },
+    {
+      "type": "java",
       "name": "_01BitManipulation",
       "request": "launch",
       "mainClass": "_01BitManipulation",
