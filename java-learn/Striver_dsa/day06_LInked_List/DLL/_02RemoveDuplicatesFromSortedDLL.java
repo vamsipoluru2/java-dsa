@@ -1,5 +1,3 @@
-import org.w3c.dom.Node;
-
 public class _02RemoveDuplicatesFromSortedDLL {
 
     // Doubly Linked List Node structure
